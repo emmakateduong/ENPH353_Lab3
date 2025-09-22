@@ -1,0 +1,9 @@
+<launch>
+   <!-- My Package launch file -->
+   <arg name="model" default="$(find enph353_ros_lab)/node/line_follow.py"/>
+   <node pkg="enph353_ros_lab"
+         type="line_follow.py"
+         name="line_follow" 
+         output="screen">
+   </node>
+</launch>
