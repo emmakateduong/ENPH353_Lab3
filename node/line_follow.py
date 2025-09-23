@@ -22,7 +22,7 @@ class line_follower:
     self.image_sub = rospy.Subscriber('/rrbot/camera1/image_raw', Image, self.callback)
     self.last_error = 0 
     self.integral = 0
-    self.Kp = 0.05 
+    self.Kp = 0.06
     self.Ki = 0
     self.Kd = 0
     self.integral_decay = 0.9
